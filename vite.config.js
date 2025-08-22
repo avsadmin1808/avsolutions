@@ -7,4 +7,5 @@ export default defineConfig({
   css: {
     devSourcemap: true, // ✅ Enables CSS source maps in dev
   },
+  base: process.env.VITE_BASE_PATH || "/avsolutions",
 })
